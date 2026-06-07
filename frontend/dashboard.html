@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <h1>My Expenses</h1>
+
+    <!-- Add Expense -->
+    <form id="expenseForm">
+      <input type="number" id="expenseamount" placeholder="Amount" required>
+      <input type="text" id="description" placeholder="Description" required>
+      <select id="category">
+        <option value="food">Food</option>
+        <option value="travel">Travel</option>
+        <option value="shopping">Shopping</option>
+        <option value="other">Other</option>
+      </select>
+      <button type="submit">Add Expense</button>
+    </form>
+
+    <!-- Expense List -->
+    <h2>Expense List</h2>
+    <ul id="expense-list"></ul>
+
+    <!-- Totals -->
+    <h3 id="dailyTotal">Daily Total: 0</h3>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
